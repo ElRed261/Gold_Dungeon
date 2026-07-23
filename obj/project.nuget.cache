@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "VdCamStpwDA=",
+  "success": true,
+  "projectFilePath": "/home/andry/Documents/Projects/CSharp/Gold_Dungeon/Gold_Dungeon.csproj",
+  "expectedPackageFiles": [
+    "/home/andry/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.8/microsoft.aspnetcore.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -12,3 +12,4 @@
 /home/andry/Documents/Projects/CSharp/Gold_Dungeon/obj/Debug/net10.0/Gold_Dungeon.pdb
 /home/andry/Documents/Projects/CSharp/Gold_Dungeon/obj/Debug/net10.0/Gold_Dungeon.genruntimeconfig.cache
 /home/andry/Documents/Projects/CSharp/Gold_Dungeon/obj/Debug/net10.0/ref/Gold_Dungeon.dll
+/home/andry/Documents/Projects/CSharp/Gold_Dungeon/obj/Debug/net10.0/Gold_Dungeon.sourcelink.json

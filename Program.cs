@@ -1,50 +1,37 @@
-﻿Random generador  = new Random();
-int playerLife = 50;
-int gold = 0;
-int potion = 3;
+﻿Personaje player = new Personaje(3,50);
+GeneradorEventos world = new GeneradorEventos();
 int exploredRoom = 0;
 
-while ( playerLife > 0 && exploredRoom < 10)
+while (player.healthPoint > 0 && exploredRoom < 10)
 {
-    int randomEvent = generador.Next(1, 4);
     Console.ReadKey();
     Console.Clear();
-    
-    if (randomEvent == 1)
+    int envent = world.GetEvent();
+
+    if (envent == 1)
     {
-        playerLife = playerLife - generador.Next(10,21);
-        Console.WriteLine($"El jugador a recibido daño, ahora tiene {playerLife} de vida");
+        int damage = world.DamageCalculated();
+        player.Damage(damage);
     }
-    
-    else if (randomEvent == 2)
+    else if (envent == 2)
     {
-        int newGold = generador.Next(50,101);
-        gold = gold + newGold;
-        Console.WriteLine($"El jugador ha encontrado {newGold} monedas de oro");
+        int gold = world.GoldCalculated();
+        player.earnGold(gold);
     }
-    else if (randomEvent == 3)
+    else if (envent == 3)
     {
-        if (potion > 0 && playerLife < 50)
-        {
-            potion--;
-            playerLife = playerLife + 15;
-            Console.WriteLine($"El jugador ha encontrado un lugar de descanso, ha usado una posion y se ha curado 15 puntos de vida, Ahora posee {playerLife} puntos de vida");
-        }
-        else
-        {
-            Console.WriteLine($"El jugador ha encontrado un  lugar seguro para descansar.");
-        }
+        player.PotionUse();
     }
     exploredRoom++;
     
-    Console.WriteLine($"Las estadísticas son: \n {exploredRoom} \n {playerLife}  de vida \n {gold}  de oro \n {potion}  pociones");
+    Console.WriteLine($"Vida: {player.healthPoint} \nDinero: {player.moneda}  \nPociones: {player.potion}");
 }
 
-if (playerLife <= 0)
+if (player.healthPoint == 0)
 {
-    Console.WriteLine($"Has muerto en la Dungeon, has perdido un botin de {gold} monedas de oro");
+    Console.WriteLine($"Has muerto, has perdido {player.moneda} de monedas de oro");
 }
 else
 {
-    Console.WriteLine($"Felicidades, has logrado salir de la Dungeon con un botin de  {gold} monedas de oro");
+    Console.WriteLine($"Felicidades, has superado la Dungeon, has obtenido un botin de {player.moneda} monedas de oro");
 }

@@ -1,16 +1,16 @@
 public class Generator
 {
-    private Random roll =  new Random();
+    private Random _roll =  new Random();
     
 
     private int LimitValueRoll(int min, int max)
     {
-        return roll.Next(min, max);
+        return _roll.Next(min, max);
     }
 
     public int WorldEvent()
     {
-        return LimitValueRoll(1, 4);
+        return LimitValueRoll(1, 5);
         
     }
     public int Gold ()
@@ -22,6 +22,11 @@ public class Generator
     {
         return LimitValueRoll(20, 41);
         
+    }
+
+    public int WhoAtk()
+    {
+        return LimitValueRoll(1,3);
     }
 
 }

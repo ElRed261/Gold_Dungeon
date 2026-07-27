@@ -4,8 +4,6 @@ public class Character
     public int healthPoints { get; set; }
     public int potions { get; set; }
     public int coins { get; set; }
-
-    Generator world = new Generator();
     public Character(int healthPoints, int potions)
     {
         this.healthPoints = healthPoints;
@@ -13,17 +11,15 @@ public class Character
         coins = 0;
     }
     
-    public void getDamage()
+    public void getDamage(int damage)
     {
-        int damage = world.Damage();
         healthPoints -= damage;
         Console.WriteLine($"El jugador ha recibido {damage} puntos de dmage");
         
     }
 
-    public void getCoin()
+    public void getCoin(int gold)
     {
-        int gold = world.Gold();
         coins += gold;
         Console.WriteLine($"El jugador ha obtenido {gold} monedas de oro");
     }

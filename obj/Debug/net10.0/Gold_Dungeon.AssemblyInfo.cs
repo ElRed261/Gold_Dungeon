@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Gold_Dungeon")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+18a513be9c7ce400ae66d030376dd1eca17162e7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74b049fcb1ac906e51562d919b8aba7a9a27bc23")]
 [assembly: System.Reflection.AssemblyProductAttribute("Gold_Dungeon")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Gold_Dungeon")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
